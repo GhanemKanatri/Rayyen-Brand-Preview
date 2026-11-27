@@ -12,19 +12,19 @@
 
 :root {
   --ink:#492822;
-  --cream:#e7dbb9;
-  --paper:#f6eedb;
-  --line:#c8b890;
+  --cream:#f8f6f4;
+  --paper:#fcfaf8;
+  --line:#ddd3cb;
   --cherry:#59223c;
   --red:#a10c62;
   --pink:#ed0c91;
 }
 .brand img { display:block; width:clamp(104px,12vw,157px); height:auto; }
-.utility { background:#eadfc0; color:#542744; border-bottom:1px solid var(--line); }
+.utility { background:#fbf9f7; color:#542744; border-bottom:1px solid var(--line); }
 .utility i { background:#a10c62; }
-header { background:#e7dbb9; }
-.hero { background:#e7dbb9; color:var(--ink); }
-.hero-wash { background:linear-gradient(270deg,#e7dbb9 0%,#e7dbb9 18%,#e7dbb9f2 28%,#e7dbb975 46%,transparent 62%); }
+header { background:#f8f6f4; }
+.hero { background:#f8f6f4; color:var(--ink); }
+.hero-wash { background:linear-gradient(270deg,#f8f6f4 0%,#f8f6f4 18%,#f8f6f4f2 28%,#f8f6f475 46%,transparent 62%); }
 .hero .kicker,.hero h1 em { color:var(--red); }
 .hero .lead { color:var(--ink); }
 .hero .light { background:#971158; color:#fff9ed; }
@@ -33,19 +33,19 @@ header { background:#e7dbb9; }
 
 
 
-.swatch-band,#searchArea { background:#efe3c6; border-color:var(--line); }
-.studio { background:#f2e5c9; color:var(--ink); }
+.swatch-band,#searchArea { background:#f3eeeb; border-color:var(--line); }
+.studio { background:#f3eeeb; color:var(--ink); }
 .studio .kicker,.studio-copy>p:not(.kicker) { color:var(--red); }
 .studio .pills button { color:var(--ink); border-color:var(--line); }
 .studio .pills [aria-pressed=true] { background:#f8bedc; color:#59223c; }
 #lookItems label { border-color:var(--line); }
 .studio .cta { background:#971158; color:#fff9ed; }
-footer { background:#e7dbb9; color:var(--ink); border-top:1px solid var(--line); }
+footer { background:#f8f6f4; color:var(--ink); border-top:1px solid var(--line); }
 @media(max-width:800px) {
-  .hero-wash { background:linear-gradient(270deg,#e7dbb9 3%,#e7dbb9ef 26%,#e7dbb96b 53%,transparent 78%); }
+  .hero-wash { background:linear-gradient(270deg,#f8f6f4 3%,#f8f6f4ef 26%,#f8f6f46b 53%,transparent 78%); }
 }
 @media(max-width:540px) {
-  .hero-wash { background:linear-gradient(0deg,#e7dbb9 0%,#e7dbb9 22%,#e7dbb9a0 46%,transparent 68%); }
+  .hero-wash { background:linear-gradient(0deg,#f8f6f4 0%,#f8f6f4 22%,#f8f6f4a0 46%,transparent 68%); }
 }
 
 .brand img { transform-origin:center; transition:transform 220ms ease-out,filter 220ms ease-out; }
