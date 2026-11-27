@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="./rayyen.svg" type="image/svg+xml"><meta name="theme-color" content="#e7dbb9">
+<title>Rayyen Beauty | ريان بيوتي</title><meta name="description" content="اكتشفي مكياج ريان بيوتي للشفاه والوجه والعيون وصمّمي إطلالتكِ بدرجاتكِ المفضّلة.">
+<link rel="stylesheet" href="./editorial.css?v=rayyen"><script defer src="./catalog.js?v=rayyen"></script><script defer src="./shop.js?v=rayyen"></script>
+</head><body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M4.5 8h15l1 13h-17zM8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S2.7 14.2 2.7 8.7a5 5 0 0 1 9.3-2.6 5 5 0 0 1 9.3 2.6C21.3 14.2 12 20 12 20Z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7.6" r="3.6"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">انتقلي إلى المحتوى</a>
+<div class="utility"><strong>نسخة معاينة</strong><span>المتجر الإماراتي <i></i> الأسعار بالدرهم</span></div>
+<header><a class="brand" href="./" aria-label="ريان بيوتي، الرئيسية"><img src="./rayyen.svg" alt="Rayyen" width="144" height="49"></a><nav aria-label="أقسام المتجر"><a href="#shop" data-nav="الكل">كل المنتجات</a><a href="#shop" data-nav="وصل حديثًا">الجديد</a><a href="#departments">الأقسام</a><a href="#looks">استوديو الإطلالات</a></nav><div class="actions"><button id="searchBtn" aria-label="بحث"><svg><use href="#i-search"/></svg></button><button id="savedBtn" aria-label="المفضلة"><svg><use href="#i-heart"/></svg></button><button id="bagBtn" aria-label="فتح السلة"><svg><use href="#i-bag"/></svg><span id="count">0</span></button></div></header>
+<main id="main">
+<section class="hero" id="hero" aria-labelledby="campaign-title"><div class="hero-art"></div><div class="hero-wash"></div><div class="hero-copy"><p class="kicker" lang="en" dir="ltr"><i></i> RAYYEN BEAUTY</p><h1 id="campaign-title">لون على<br><em>طريقتكِ.</em></h1><p class="lead">من لمسة زهريّة ناعمة إلى درجة توتيّة جريئة، اختاري مكياجكِ من ريان بيوتي.</p><a class="cta light" href="#shop" data-nav="شفاه">اكتشفي مكياج الشفاه</a></div></section>
+<div class="swatch-band" aria-hidden="true"><span>توتي شفّاف</span><i style="--c:#854355"></i><span>وردي دافئ</span><i style="--c:#b57579"></i><span>بني موكا</span><i style="--c:#784b41"></i><span>برقوقي عميق</span><i style="--c:#573047"></i><span>كرزي غنيّ</span><i style="--c:#922a3b"></i></div>
+<section class="wrap" id="departments"><div class="section-head"><div><p class="kicker" dir="ltr">THE BEAUTY COUNTER</p><h2>تسوّقي حسب القسم</h2></div><a class="textlink" href="#shop" data-nav="الكل">كل المنتجات</a></div><div class="departments">
+<a class="dept lips" href="#shop" data-nav="شفاه"><strong>الشفاه</strong></a><a class="dept face" href="#shop" data-nav="وجه"><strong>الوجه</strong></a><a class="dept eyes" href="#shop" data-nav="عيون"><strong>العيون</strong></a><a class="dept sets" href="#shop" data-nav="أطقم"><strong>الأطقم</strong></a></div></section>
+<section class="wrap catalog" id="shop"><div class="section-head"><div><p class="kicker" dir="ltr">THE COLLECTION</p><h2>مجموعة المكياج</h2></div><button class="textlink" id="compareBtn">المقارنة (<span id="compareCount">0</span>)</button></div>
+<div id="searchArea" hidden><label for="query">ابحثي باسم المنتج أو الدرجة</label><input id="query" type="search" placeholder="مثلاً ملمّع أو كرزي" maxlength="80"><div id="suggestions"></div></div>
+<div id="filters" class="pills" aria-label="الأقسام"></div><div class="filterbar"><label>الميزانية <select id="budget"><option value="">كل الأسعار</option><option value="75">حتى ٧٥ د.إ</option><option value="100">حتى ١٠٠ د.إ</option><option value="150">حتى ١٥٠ د.إ</option></select></label><label>اللمسة <select id="finish"><option value="">كل اللمسات</option></select></label><label>الترتيب <select id="sort"><option value="best">اختيار المتجر</option><option value="low">الأقل سعرًا</option><option value="high">الأعلى سعرًا</option></select></label><span id="resultCount" aria-live="polite"></span></div><div id="applied"></div><div id="products" class="grid"></div><p class="note">صور المنتجات والأسعار المعروضة توضيحية. الأسعار بالدرهم الإماراتي.</p></section>
+<section id="looks" class="studio"><div class="studio-art" role="img" aria-label="أحمر شفاه وبلاشر بدرجات متناسقة"></div><div class="studio-copy"><p class="kicker" dir="ltr">THE LOOK STUDIO</p><h2>ركّبي إطلالتكِ.</h2><p>اختاري الإطلالة ثم حدّدي القطع التي ترغبين في إضافتها.</p><div id="lookTabs" class="pills"></div><div id="lookItems"></div><button id="addLook" class="cta light"></button></div></section>
+<section class="wrap" id="recent" hidden><div class="section-head"><h2>شاهدتِ مؤخرًا</h2><button class="textlink" id="clearRecent">مسح السجل</button></div><div id="recentItems" class="grid"></div></section>
+</main><footer><a class="brand" href="./" aria-label="ريان بيوتي، الرئيسية"><img src="./rayyen.svg" alt="Rayyen" width="144" height="49"></a><div><a href="#shop">تسوّقي المجموعة</a></div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="panel-head"><h2 id="panelTitle"></h2><button id="closePanel" aria-label="إغلاق">×</button></div><div id="panelBody"></div></dialog><div id="toast" role="status"></div>
+</body></html>
